@@ -1,11 +1,11 @@
 Welcome to the projectJDBC wiki!
-Documentation for Application 
+# Documentation for Application 
 
-1.Program Description 
+## 1.Program Description 
 
 Program for inventory of school equipment.  It will be used by the director, supply manager, and delivery person. SQL database used.  
 
-Structure: 
+Structure:
 
  4 main types of packages:  
 
@@ -19,7 +19,7 @@ resources, inside which init.sql
 
                 
 
- There are 6 tables in sql: 
+ ### There are 6 tables in sql: 
 
 Caretaker, director, delivery person: variables for username and password; 
 
@@ -53,13 +53,13 @@ Thanks to the app class, you can select the user type, log in to your account, s
 
  
 
-2.Technical Specification 
+## 2.Technical Specification 
 
 School inventory is intended to summarize information about equipment. Users of the program are the director, the supply manager, and the delivery person.  Depending on the account category, the corresponding menu opens.  Everyone will have their own access to the system using a login and password.  You need to execute the selected requests from the menu. 
 
  
 
-The account of the Zavkhoz 
+### The account of the Zavkhoz 
 
 1. The program starts and prompts you to enter the account type and type the keyword first. 
 
@@ -121,7 +121,7 @@ The program is completed, we will be glad to see you back
 
  
 
-The Delivery account 
+### The Delivery account 
 
 1. The program starts and suggests that the first thing to do is to keep the account type 
 
@@ -171,7 +171,7 @@ The program is completed, we will be glad to have you back.
 
  
 
-Director 
+### Director 
 
 1. The program starts and suggests that the first thing to do is to keep an account type and type a keyword 
 
